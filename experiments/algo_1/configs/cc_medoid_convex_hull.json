@@ -1,7 +1,0 @@
-{
-  "source_run": "experiments/algo_1/testing/05_candidates/runs/trials/run_hull_distance_no_edt",
-  "thresholds_px": [80],
-  "tie_tolerance_px": 0.001,
-  "benchmark_warmups": 3,
-  "benchmark_repetitions": 31
-}

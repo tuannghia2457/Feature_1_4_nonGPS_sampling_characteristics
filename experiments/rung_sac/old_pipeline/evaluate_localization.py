@@ -3,7 +3,6 @@
 import argparse
 from collections import Counter
 from dataclasses import asdict
-from importlib import import_module
 import json
 from pathlib import Path
 import subprocess
@@ -12,13 +11,13 @@ import numpy as np
 from PIL import Image
 
 from core.common import read_json, write_json
+from experiments.rung_sac.error_statistics import statistics
 from experiments.rung_sac.build_database import create_run, sha256
 from experiments.rung_sac.old_pipeline.localization_figures import comparison_figures, position_maps, query_pair
 from experiments.rung_sac.common import QUERY_COUNT, gps_positions, verify_freeze, write_csv
 from experiments.rung_sac.reference_grid import ReferenceGrid, read_reference
 
 
-statistics = import_module('experiments.hcmut_feature 4.src.m3_metrics').statistics
 
 
 def local_distance_m(first, second, grid):

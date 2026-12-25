@@ -14,7 +14,6 @@ Differences from `rung_sac.scale_search`, none in the method: the query count co
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor
-from importlib import import_module
 from itertools import repeat
 import json
 from pathlib import Path
@@ -24,6 +23,7 @@ from time import perf_counter
 import numpy as np
 
 from core.common import read_json, write_json
+from experiments.rung_sac.error_statistics import statistics
 from experiments.rung_sac.audit_query_support import read_metadata
 from experiments.rung_sac.build_database import create_run, sha256
 from experiments.rung_sac.common import LAMBDA_A, LAMBDA_G, gps_positions, load_reference, read_csv, write_csv
@@ -31,7 +31,6 @@ from experiments.rung_sac.reference_grid import ANALYSIS_GSD_M, ReferenceGrid
 from experiments.rung_sac.scale_search import MULTIPLES, POSITIONS, best_per_query, positions, search_one
 from experiments.rung_sac.vertex_localization import to_work
 
-statistics = import_module('experiments.hcmut_feature 4.src.m3_metrics').statistics
 
 HERE = Path(__file__).resolve().parent
 TAU, RADIUS = 20, 80  # Rung Sac default (AGENTS.md); other pairs with --tau / --radius

@@ -69,4 +69,4 @@ $reg = 'experiments/rung_sac/runs/localization/query_registration/run'
 | Otsu mới (275 đỉnh) | `vertex_localization_tau_s_20px_R_80px_valid_otsu/run/` |
 | Otsu cũ (217 đỉnh) | `vertex_localization_tau_s_20px_R_80px/run/` |
 
-Mỗi folder có `inference/predictions.csv`, `prediction_manifest.json`, `evaluation/run/report.md`, `metrics.json`, `per_query.csv`. Bản sao trong Git: [figures/vertex_localization/](figures/vertex_localization/).
+Mỗi folder có `inference/predictions.csv`, `prediction_manifest.json`, `evaluation/run/report.md`, `metrics.json`, `per_query.csv`. Bản sao trong Git: figures/vertex_localization/.

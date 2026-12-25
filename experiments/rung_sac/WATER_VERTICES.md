@@ -5,9 +5,9 @@ Dữ liệu `../Dataset/Rung_sac_demo2/`: ảnh R `Rung_Sac_demo_2.png` (10142 �
 ## Cách đo
 
 - Đỉnh thô: đúng `build_database --valid-otsu` (Otsu trên pixel hợp lệ, hull tán cây, đỉnh GVD bậc ba). Lọc đĩa R = 80 px và CC medoid τ_s = 20 px như database Rừng Sác.
-- Nước = pixel hợp lệ không phải tán cây. Lòng sông = `extract_main_river` của [river_tree_research](../algo_1/river_tree_research/docs/MAIN_RIVER.md): lõi EDT bán kính 20 px (4 m), dải bờ 10 px (2 m) được giữ là bờ.
+- Nước = pixel hợp lệ không phải tán cây. Lòng sông = `extract_main_river` của river_tree_research: lõi EDT bán kính 20 px (4 m), dải bờ 10 px (2 m) được giữ là bờ.
 
-## Kết quả ([hình](figures/water_audit/water_vertices.png), [số liệu](figures/water_audit/counts.json))
+## Kết quả (hình, số liệu)
 
 | Vertices | River interior | Shore band (≤ 2 m) | Land | Total |
 |---|---:|---:|---:|---:|
@@ -25,7 +25,7 @@ Dữ liệu `../Dataset/Rung_sac_demo2/`: ảnh R `Rung_Sac_demo_2.png` (10142 �
 3. **Đỉnh trên bờ (bản thảo, ví dụ Cần Giờ):** điểm b trên đường bờ Γ_R mà hull gần nhất đổi từ C_i sang C_j, tức b ∈ Γ_R ∩ B_ij.
 4. **Otsu bỏ nước:** tính ngưỡng tán cây trên pixel hợp lệ không phải nước, như đã làm với NoData.
 
-## Lọc đỉnh trong sông và thêm đỉnh bờ ([river_bank_vertices.py](river_bank_vertices.py), [hình](figures/water_audit/river_bank_vertices.png), [số liệu](figures/water_audit/summary.json))
+## Lọc đỉnh trong sông và thêm đỉnh bờ ([river_bank_vertices.py](river_bank_vertices.py), hình, số liệu)
 
 Theo yêu cầu của chủ repo: bỏ đỉnh trong lòng sông, giữ nguyên cách làm trên đất rừng, rồi thêm đỉnh quanh bờ sông.
 
@@ -42,7 +42,7 @@ Theo yêu cầu của chủ repo: bỏ đỉnh trong lòng sông, giữ nguyên 
 - Mọi đỉnh bị bỏ đều trong lòng sông; đỉnh bờ nằm đúng mép nước. Database không còn đỉnh nào giữa sông.
 - Còn ít đỉnh bờ: 11/23 bị loại vì đĩa 16 m chạm NoData (bờ Bắc nhiều lỗ trắng, đầu Tây sát mép ảnh), và gom cụm τ_s nối các đỉnh bờ gần nhau với nhau và với đỉnh rừng. Nguyên nhân gốc là chỉ có 87 hull: bờ Nam gần như là một hull lớn nên dọc bờ ít chỗ đổi hull gần nhất.
 
-## Otsu có và không có sông ([water_otsu_figure.py](water_otsu_figure.py), [hình](figures/water_audit/water_otsu_comparison.png))
+## Otsu có và không có sông ([water_otsu_figure.py](water_otsu_figure.py), hình)
 
 Sông tìm từ ngưỡng thứ nhất như trên; ngưỡng thứ hai là Otsu trên pixel hợp lệ trừ sông.
 
@@ -53,7 +53,7 @@ Sông tìm từ ngưỡng thứ nhất như trên; ngưỡng thứ hai là Otsu 
 
 Khi có sông, histogram có hai đỉnh là nước (quanh 0) và rừng (quanh 15–20), nên Otsu cắt giữa nước và rừng: gần như mọi pixel đất thành tán cây và tán dính thành vài mảng lớn. Bỏ sông thì Otsu cắt giữa tán và khe tán; tỷ lệ tán 56,7% gần bằng ảnh R cũ (56,6%). Chưa chạy lại tìm đỉnh Voronoi với ngưỡng mới.
 
-## Lọc sông và thêm đỉnh bờ với Otsu bỏ sông ([hình](figures/water_audit/river_bank_vertices_otsu_without_river.png), [số liệu](figures/water_audit/summary_otsu_without_river.json))
+## Lọc sông và thêm đỉnh bờ với Otsu bỏ sông (hình, số liệu)
 
 Cùng script, thêm `--otsu-without-river`: sông vẫn là sông tìm từ ngưỡng 9,64; chỉ ngưỡng tán cây đổi thành 15,96 (379 hull).
 
@@ -71,7 +71,7 @@ Cùng script, thêm `--otsu-without-river`: sông vẫn là sông tìm từ ngư
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.water_vertex_audit --reference ../Dataset/Rung_sac_demo2/Rung_Sac_demo_2.png
 ```
 
-Output (Git bỏ qua): `runs/water_audit/run/` (`water_vertices.png`, `counts.json`); bản sao trong Git: [figures/water_audit/](figures/water_audit/). Đỉnh thô được cache ở `runs/database/raw_vertices/`.
+Output (Git bỏ qua): `runs/water_audit/run/` (`water_vertices.png`, `counts.json`); bản sao trong Git: figures/water_audit/. Đỉnh thô được cache ở `runs/database/raw_vertices/`.
 
 ```powershell
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.river_bank_vertices --reference ../Dataset/Rung_sac_demo2/Rung_Sac_demo_2.png

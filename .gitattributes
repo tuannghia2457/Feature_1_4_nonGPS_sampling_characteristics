@@ -1,12 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
-# Preserve the recorded SHA-256 digests of the published Rung Sac outputs.
-/experiments/algo_1/testing/06_descriptor/runs/trials/rung_sac/** -text
-/experiments/algo_1/testing/08_localization/runs/trials/rung_sac/** -text
-/experiments/rungvivu/runs/** -text
-
-# The same for the saved runs behind the paper (see LOGS.md): stored byte for byte.
+# Saved runs behind the paper (see LOGS.md) are stored byte for byte, so their SHA-256 digests hold.
 /experiments/paper_outputs/** -text
 /experiments/single_scale/runs/** -text
 /experiments/single_scale/lambda_sweep/runs/** -text

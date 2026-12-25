@@ -1,36 +1,32 @@
 # Experiments
 
-Quy ước được chủ repository chốt ngày **2026-10-11**: mọi thử nghiệm mới, code thử nghiệm và output đều nằm trong `experiments/`. Thử nghiệm và so sánh ở đây trước; chỉ sửa thuật toán hoặc reorganize production khi chủ repository xác nhận phương án.
+Run every command from the repository root. The [main README](../README.md) explains the installation and the data paths, and [LOGS.md](../LOGS.md) lists every saved run with its status.
 
-| Nhóm | Nội dung |
+## Used in the paper
+
+| Folder | Content | Paper |
+|---|---|---|
+| [`single_scale/`](single_scale) | Localization of all queries at the EXIF scale, and the weight sweep in [`lambda_sweep/`](single_scale/lambda_sweep) | Table 1, Table 2 |
+| [`denseUAV/`](denseUAV/README.md) | DenseUAV baseline: data export, training, fine-tuning, evaluation | Table 1, Figure 3 |
+| [`paper_outputs/`](paper_outputs) | McNemar test, Figure 3, check of Table 1 | Table 1, Figure 3 |
+| [`rung_sac_1/`](rung_sac_1/README.md) | Reference database of Rung Sac 1 (275 vertices) | Tables 1 and 2, Figure 2 |
+| [`rung_sac_2/`](rung_sac_2/README.md) | Reference database of Rung Sac 2 (98 vertices, river handling) | Tables 1 and 2 |
+| [`rung_sac/`](rung_sac/README.md) | Code shared by the folders above: map grid, database, query description, matching | all |
+
+## Support files
+
+| Folder | Content |
 |---|---|
-| [Reference / crop workspace](ref_query/README.md) | Mỗi ảnh lớn có nhiều crop theo tọa độ; dùng chung database và lưu output riêng cho từng crop |
-| [Algorithm 1](algo_1/README.md) | Script thử nghiệm, config, test và output (`testing/`) của Algorithm 1 |
-| [polygon_boundary_preprocessing](trials/polygon_boundary_preprocessing/docs/README.md) | Thử Convex Hull và RDP độc lập |
-| [overlap_resolution](trials/overlap_resolution/) | Các thử nghiệm xử lý overlap đã có |
-| [convex_partition](trials/convex_partition/README.md) | Classification, Greene/Hertel–Mehlhorn, benchmark, validation và controls |
-| [rung_sac](rung_sac/README.md), [rungvivu](rungvivu/README.md), [hcmut_feature 4](<hcmut_feature 4/README.md>) | Thử nghiệm định vị trên từng bộ dữ liệu UAV |
-| [denseUAV](denseUAV/README.md) | So sánh Feature 4 với DenseUAV (ViT-S tự huấn luyện) trên Rừng Sác demo 1 và demo 2 |
-| [core/](../core/README.md) | Code dùng chung cho Algorithm 1, chuyển ra khỏi `algo_1/` ngày 2026-11-09 |
-| `regression/runs/` | Log pytest, JUnit XML, cache và file tạm theo từng lượt |
+| [`rung_sac_lambda/`](rung_sac_lambda/README.md) | Earlier weight sweep; `single_scale/lambda_sweep/` reuses its code |
+| `algo_1/configs/` | Default settings of the command-line tools in [`core/`](../core/README.md) |
+| `trials/overlap_resolution/` | Geometry loading used by `core/filter.py` and `core/run_candidates.py` |
 
-Mỗi lượt thử dùng tên thư mục mới, ví dụ `runs/run_YYYYMMDD_HHMMSS_microseconds/`; không ghi đè kết quả cũ. Với experiment mới, dùng `code/`, `configs/`, `docs/` và `runs/<run_id>/{figures,metrics,geometry,logs}/`. Các archive cũ giữ nguyên bố cục bên trong và thông số đã ghi nhận.
+`rung_sac/old_otsu/`, `rung_sac/old_pipeline/` and the 15-scale searches in `rung_sac_1/` and `rung_sac_2/` are earlier work and are not part of the paper.
 
-Dữ liệu ảnh đầu vào vẫn ở `examples/`, dataset ở `data/`, fixtures chuẩn ở `tests/fixtures/`; production ở `python/gvd_uav/` và `cpp/`. Tài liệu giám sát vẫn ở `docs/`. Log/JSON lịch sử giữ đường dẫn lúc chạy; dùng bảng di chuyển để tìm vị trí hiện tại.
+## Tests
 
-## Chạy test và thử segmentation
-
-Chạy từ repository root bằng môi trường đã kiểm chứng:
-
-```powershell
-.\.venv312\Scripts\python.exe -B experiments/run_tests.py
-.\.venv312\Scripts\python.exe -B experiments/run_tests.py tests/test_fixed_heading.py
-.\.venv312\Scripts\python.exe -B experiments/algo_1/code/compare_segmentations.py
+```bash
+python -B -m pytest tests core/tests experiments/rung_sac/tests experiments/denseUAV/tests experiments/single_scale/lambda_sweep/tests
 ```
 
-`run_tests.py` tạo lượt mới với ID ngắn `run_<id>` để các đường dẫn lồng sâu không vượt giới hạn Windows, rồi truyền `--basetemp`, `--junitxml`, `cache_dir` cho pytest. Mọi output do bộ test sinh qua pytest nằm trong lượt đó; không thay `TEMP`/`TMP`, `PYTHONPATH` hoặc import path. Với CLI yêu cầu `--out`, luôn truyền đường dẫn mới dưới `experiments/`.
-
-Lượt so sánh segmentation hiện có: [ảnh segmentation trên ảnh gốc](algo_1/testing/02_segmentation/runs/trials/run/comparison/segmentation_comparison.png) và [compact sets trên ảnh gốc](algo_1/testing/02_segmentation/runs/trials/run/comparison/compact_set_comparison.png).
-
-
-Algorithm 1 (2026-10-14): all phase outputs are centralized in [testing](algo_1/testing/README.md), under `testing/<phase>/runs/` and `testing/<phase>/results/`. Open the [run index](algo_1/testing/RUN_INDEX.md). Code and configs are in `algo_1/code/`, `algo_1/configs/` and `core/`; the phase folders were removed on 2026-11-09.
+`run_tests.py` runs the same suite with the Windows environment `.venv312` and saves its log under `experiments/regression/runs/`.

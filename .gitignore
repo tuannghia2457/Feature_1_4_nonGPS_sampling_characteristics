@@ -5,6 +5,7 @@
 /.venv*/
 /venv/
 __pycache__/
+.ipynb_checkpoints/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
@@ -49,13 +50,6 @@ CMakeCache.txt
 # Ignore everything inside testing
 /experiments/algo_1/testing/**
 
-# ==========================================
-# Reference Query - Generated data
-# ==========================================
-
-# Ignore generated crops and databases
-/experiments/ref_query/cases/
-
 # Rung Sac run outputs (owner rule 2026-11-12: outputs live in the dataset folder)
 /experiments/rung_sac/runs/
 
@@ -91,5 +85,3 @@ CMakeCache.txt
 !/experiments/**/config.json
 !/experiments/rung_sac/crop_retrieval.json
 !/experiments/rung_sac/old_pipeline/localization_R80.json
-!/experiments/rungvivu/localization.json
-!/experiments/hcmut_feature 4/src/compat/provenance.json

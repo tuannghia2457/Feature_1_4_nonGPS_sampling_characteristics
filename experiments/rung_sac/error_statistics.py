@@ -1,6 +1,7 @@
-"""Explicit infinity/failure scoring for proxy predictions; no inference code."""
-from __future__ import annotations
+"""Summary of localization errors in metres; a failed query counts as an infinite error."""
+
 import math
+
 import numpy as np
 
 
@@ -30,29 +31,3 @@ def statistics(values):
             median_m=float(np.median(finite)) if len(finite) else None,
             p90_m=float(np.percentile(finite,90)) if len(finite) else None,
             max_m=float(finite.max()) if len(finite) else None))
-
-
-def prediction_error(record,ground_truth):
-    point=record.get('predicted_candidate_position')
-    if record.get('matching_status')!='matched' or point is None:
-        return math.inf
-    point=np.asarray(point,dtype=float)
-    target=np.asarray(ground_truth,dtype=float)
-    if point.shape!=(2,) or target.shape!=(2,) or not np.isfinite(point).all() or not np.isfinite(target).all():
-        raise ValueError('Invalid projected point')
-    return math.hypot(float(point[0]-target[0]),float(point[1]-target[1]))
-
-
-def query_path(value):
-    return str(value).replace('\\','/').removeprefix('./')
-
-
-def join_by_image(predictions,queries):
-    by_path={query_path(q['image_path']):q for q in queries}
-    if len(by_path)!=len(queries) or len({q['query_id'] for q in queries})!=len(queries):
-        raise ValueError('Duplicate ground-truth IDs or image paths')
-    if len({query_path(p['relative_image_path']) for p in predictions})!=len(predictions):
-        raise ValueError('Duplicate prediction image paths')
-    if {query_path(p['relative_image_path']) for p in predictions}!=set(by_path):
-        raise ValueError('Prediction/GT image identity sets differ')
-    return [(p,by_path[query_path(p['relative_image_path'])]) for p in predictions]

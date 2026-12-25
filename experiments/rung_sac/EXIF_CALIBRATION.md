@@ -34,7 +34,7 @@ Vị trí = tâm ảnh ước lượng; sai số so với GPS camera. Mỗi góc
 
 Trên 40 ảnh không dùng để hiệu chỉnh: flight yaw + tỉ lệ hiệu chỉnh đạt 33/40 trong 10 m (trung vị 5,14 m); flight yaw + tỉ lệ EXIF đạt 14/40 (trung vị 41,27 m).
 
-Report đầy đủ từng biến thể (cả hai mốc chấm, cả cách lấy đỉnh): [figures/exif_calibration/](figures/exif_calibration/).
+Report đầy đủ từng biến thể (cả hai mốc chấm, cả cách lấy đỉnh): figures/exif_calibration/.
 
 ## 4. Nhận xét
 

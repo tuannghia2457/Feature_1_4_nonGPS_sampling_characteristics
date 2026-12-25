@@ -50,9 +50,9 @@ Mỗi hàng là một ảnh query sai ở hạng 1: ảnh query (đã xoay về 
 
 | Hình | Nội dung |
 |---|---|
-| [failure_map.png](figures/tile_retrieval/failure_map.png) | Mọi ca sai của hai cách trên ảnh R: mũi tên từ tâm thật tới ảnh nhỏ hạng 1 (cam: còn chồng lấn, đỏ: không chồng lấn) |
-| [failures_best_pair.png](figures/tile_retrieval/failures_best_pair.png) | 13 ca sai của Algorithm 1 |
-| [failures_top5_mean_raw.png](figures/tile_retrieval/failures_top5_mean_raw.png) | 3 ca sai của "trung bình 5 cặp, đỉnh chưa gom cụm" |
+| failure_map.png | Mọi ca sai của hai cách trên ảnh R: mũi tên từ tâm thật tới ảnh nhỏ hạng 1 (cam: còn chồng lấn, đỏ: không chồng lấn) |
+| failures_best_pair.png | 13 ca sai của Algorithm 1 |
+| failures_top5_mean_raw.png | 3 ca sai của "trung bình 5 cặp, đỉnh chưa gom cụm" |
 
 | Query | Algorithm 1: ảnh nhỏ hạng 1 → đúng nhất (hạng của ảnh đúng) | IoU hạng 1 | Lệch (m) | Trung bình 5 cặp, chưa gom cụm |
 |---|---|---:|---:|---|
@@ -75,7 +75,7 @@ Mỗi hàng là một ảnh query sai ở hạng 1: ảnh query (đã xoay về 
 - 3 ca sai xa (DJI_0303, DJI_0319, DJI_0322) chọn ảnh nhỏ cách 320–335 m. Điểm Algorithm 1 chỉ lấy một cặp đỉnh giống nhất, nên một cặp trùng hợp ở nơi khác đủ để kéo cả ảnh lên hạng 1; lấy trung bình 5 cặp và dùng mọi đỉnh của ảnh nhỏ thì cả ba ca này hết sai xa.
 - Cả 3 ca sai còn lại của cách tốt nhất đều là ảnh kề bên, ảnh đúng đứng hạng 2.
 
-Hình khác đã đưa vào Git: [tile_overview.png](figures/tile_retrieval/tile_overview.png) (24 ảnh nhỏ trên ảnh R), [tile_contact_sheet.png](figures/tile_retrieval/tile_contact_sheet.png) (24 ảnh nhỏ và đỉnh Voronoi), [retrieval_curves.png](figures/tile_retrieval/retrieval_curves.png) (R(K), SDM(K)), [per_query.csv](figures/tile_retrieval/per_query.csv) (kết quả từng ảnh query, từng cách).
+Hình khác đã đưa vào Git: tile_overview.png (24 ảnh nhỏ trên ảnh R), tile_contact_sheet.png (24 ảnh nhỏ và đỉnh Voronoi), retrieval_curves.png (R(K), SDM(K)), per_query.csv (kết quả từng ảnh query, từng cách).
 
 ## 4. Giới hạn
 

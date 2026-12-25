@@ -16,7 +16,7 @@ from experiments.rung_sac.build_database import ROOT, create_run
 
 REPO = ROOT.name
 TRACKED = ('pyproject.toml', 'CMakeLists.txt', 'requirements.txt', 'README.md', 'cpp/', 'python/gvd_uav/', 'core/',
-           'experiments/rung_sac/', 'experiments/hcmut_feature 4/src/',
+           'experiments/rung_sac/',
            'experiments/trials/overlap_resolution/__init__.py', 'experiments/trials/overlap_resolution/common.py',
            'examples/rung-ngap-man-can-gio-viviu-14.jpg')  # sample image used by experiments/rung_sac/tests
 SKIP = ('experiments/rung_sac/figures/', 'experiments/rung_sac/old_otsu/')

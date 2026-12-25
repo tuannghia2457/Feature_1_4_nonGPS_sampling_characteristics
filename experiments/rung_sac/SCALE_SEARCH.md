@@ -34,7 +34,7 @@ Các hàng 2–5 lấy từ [VERTEX_LOCALIZATION.md](VERTEX_LOCALIZATION.md) và
 | <= 10 m (of 48) | 21 | 39 | 42 | 38 | 43 | 42 | 34 | 34 | 19 |
 | Median (m) | 11.00 | 6.64 | 5.63 | 6.26 | 5.48 | 5.38 | 6.49 | 7.30 | 34.07 |
 
-Đầy đủ 15 bội số, cả hai mốc chấm và hai cách đặt vị trí: [figures/scale_search/report.md](figures/scale_search/report.md).
+Đầy đủ 15 bội số, cả hai mốc chấm và hai cách đặt vị trí: figures/scale_search/report.md.
 
 ### Tỉ lệ được chọn so với tỉ lệ từ so khớp NCC
 
@@ -69,10 +69,10 @@ $reg = 'experiments/rung_sac/runs/localization/query_registration/run'
 
 `--calibration` chỉ được đọc khi chấm, để tách 40 ảnh không dùng hiệu chỉnh. Thêm `--run <folder>` để chấm lại một lượt đã khoá.
 
-Hình cho bản thảo Feature 4 (`scale_search_figures`, lượt `runs/localization/scale_search_figures/run`), chép vào [figures/feature4_paper/](figures/feature4_paper/) với tên dùng trong LaTeX: `rungsac_localization_map.png` (48 GPS và tâm ước lượng trên ảnh R), `rungsac_scale_sensitivity.png` (số ảnh ≤ 10 m theo từng tỉ lệ cố định; tỉ lệ chọn so với tỉ lệ NCC), `rungsac_match_example.png` (DJI_0320, ảnh có sai số trung vị: cặp đỉnh khớp), và `rungsac_reference_vertices_tau20_R80.png` (275 đỉnh và đĩa R = 80 px, chép từ `runs/database/reference_descriptor_regions/run_4`).
+Hình cho bản thảo Feature 4 (`scale_search_figures`, lượt `runs/localization/scale_search_figures/run`), chép vào figures/feature4_paper/ với tên dùng trong LaTeX: `rungsac_localization_map.png` (48 GPS và tâm ước lượng trên ảnh R), `rungsac_scale_sensitivity.png` (số ảnh ≤ 10 m theo từng tỉ lệ cố định; tỉ lệ chọn so với tỉ lệ NCC), `rungsac_match_example.png` (DJI_0320, ảnh có sai số trung vị: cặp đỉnh khớp), và `rungsac_reference_vertices_tau20_R80.png` (275 đỉnh và đĩa R = 80 px, chép từ `runs/database/reference_descriptor_regions/run_4`).
 
 ```powershell
 .venv312/Scripts/python.exe -B -m experiments.rung_sac.scale_search_figures --run experiments/rung_sac/runs/localization/scale_search_tau_s_20px_R_80px_valid_otsu/run --queries "$data/Rung_Sac_Demo" --reference "$data/Rung_Sac_demo.png"
 ```
 
-Output (Git bỏ qua): `runs/localization/scale_search_tau_s_20px_R_80px_valid_otsu/run/` với `inference/per_scale.csv` (48 × 15 hàng), `inference/config.json`, `prediction_manifest.json`, `evaluation/run/{report.md, metrics.json, per_query.csv}`. Bản sao trong Git: [figures/scale_search/](figures/scale_search/).
+Output (Git bỏ qua): `runs/localization/scale_search_tau_s_20px_R_80px_valid_otsu/run/` với `inference/per_scale.csv` (48 × 15 hàng), `inference/config.json`, `prediction_manifest.json`, `evaluation/run/{report.md, metrics.json, per_query.csv}`. Bản sao trong Git: figures/scale_search/.

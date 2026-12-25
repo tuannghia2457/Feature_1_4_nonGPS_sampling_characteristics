@@ -1,4 +1,4 @@
-# Personal Python setup for Nghia; pyproject.toml remains the source of truth.
+# Pinned Python 3.12 environment; pyproject.toml remains the source of truth.
 # Direct runtime + test/plot dependencies, pinned to the verified .venv312.
 numpy==2.5.3
 scipy==1.18.1

@@ -90,7 +90,7 @@ R and SDM are percentages. A crop is relevant when its IoU with the true query f
 | Chance (expected) | 3.4 | 15.8 | 28.9 | 4.6 | 4.6 | 4.6 | 0.05 | 40.4 |
 | Ceiling (ranked by true IoU) | 100.0 | 100.0 | 100.0 | 75.5 | 63.9 | 55.5 | 0.81 | 0 |
 
-![R(K) and SDM(K) on the 48 queries](figures/crop_retrieval_curves.png)
+*R(K) and SDM(K) on the 48 queries*
 
 ### 4.2. 40 query không dùng để hiệu chỉnh
 

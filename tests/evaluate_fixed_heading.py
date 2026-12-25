@@ -1,9 +1,9 @@
 """Reproduce the fixed-heading RGB crop milestone (GSD is assumed, not measured).
 
 Run with a fresh output directory:
-  python experiments/algo_1/code/evaluate_fixed_heading.py
+  python tests/evaluate_fixed_heading.py
 Or evaluate an existing crop:
-  python experiments/algo_1/code/evaluate_fixed_heading.py --query query.png --gt query.json
+  python tests/evaluate_fixed_heading.py --query query.png --gt query.json
 """
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ from gvd_uav.reference_map import (DroneParams, ReferenceMap, default_map_filter
                                     default_query_filter)
 from gvd_uav.uav_localization import extract_candidates
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[1]
 EXPERIMENT = ROOT / "experiments/algo_1/testing/08_localization"
 RUN_ID = 'run'
 HERE = ROOT / "examples"

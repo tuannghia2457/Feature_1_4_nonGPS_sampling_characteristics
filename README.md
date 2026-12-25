@@ -13,7 +13,7 @@ Code, aerial images and run logs of the paper. The method finds the position of 
 
 Each query image is rotated north-up with its compass heading and resampled **once**, to the ground footprint computed from the altitude and field of view in the EXIF data (the median over the flight, multiple 1.00). There is no search over scales. The camera GPS is used only to score the results.
 
-The method is implemented in [`cpp/`](cpp) (Voronoi engine, CGAL), [`python/gvd_uav/`](python/gvd_uav) (segmentation and bindings), [`core/`](core) (clustering, descriptor, matching) and [`experiments/rung_sac/`](experiments/rung_sac) (shared Rung Sac pipeline). The pipeline also imports helper modules from `experiments/algo_1/`, `experiments/hcmut_feature 4/` and `experiments/trials/`. Results under `experiments/` that neither this page nor [LOGS.md](LOGS.md) mentions are not part of the paper.
+The method is implemented in [`cpp/`](cpp) (Voronoi engine, CGAL), [`python/gvd_uav/`](python/gvd_uav) (segmentation and bindings), [`core/`](core) (clustering, descriptor, matching) and [`experiments/rung_sac/`](experiments/rung_sac) (shared Rung Sac pipeline). [`experiments/README.md`](experiments/README.md) lists the folders under `experiments/`. Results under `experiments/` that neither this page nor [LOGS.md](LOGS.md) mentions are not part of the paper.
 
 ## Paper to repository
 

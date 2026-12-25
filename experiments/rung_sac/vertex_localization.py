@@ -15,7 +15,6 @@ the vertex's distance from the centre (up to ~50 m) as error.
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor
-from importlib import import_module
 from itertools import repeat
 from pathlib import Path
 import subprocess
@@ -24,6 +23,7 @@ from time import perf_counter
 import numpy as np
 
 from core.common import read_json, write_json
+from experiments.rung_sac.error_statistics import statistics
 from experiments.rung_sac.audit_query_support import load_query, prepare_query, read_metadata
 from experiments.rung_sac.build_database import create_run, sha256
 from experiments.rung_sac.common import (LAMBDA_A, LAMBDA_G, QUERY_COUNT, ROOT, RUNS_ROOT, gps_positions,
@@ -33,7 +33,6 @@ from experiments.rung_sac.crop_retrieval import distances
 from experiments.rung_sac.old_pipeline.localize_queries import describe_orientations
 from experiments.rung_sac.reference_grid import ReferenceGrid
 
-statistics = import_module('experiments.hcmut_feature 4.src.m3_metrics').statistics
 TAU = 20
 DEFAULT_DATABASE = ROOT / 'experiments/rung_sac/runs/database/tau_s_20px_R_80px_valid_otsu/run'
 METHODS = ('legacy_vertex', 'calibrated_vertex', 'calibrated_center')

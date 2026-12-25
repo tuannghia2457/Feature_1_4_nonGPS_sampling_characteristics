@@ -96,6 +96,10 @@ def test_independent_validator_detects_same_area_wrong_partition():
     assert r["overlap_area"] > 0 and r["symmetric_difference_area"] > 0
 
 
+needs_crowns=pytest.mark.skipif(not DEFAULT_GEOJSON.is_file(),reason="historical crown file is not in the repository")
+
+
+@needs_crowns
 @pytest.mark.parametrize("algorithm",ALGORITHMS)
 def test_all_real_crowns(algorithm):
     before=DEFAULT_GEOJSON.read_bytes()
@@ -107,6 +111,7 @@ def test_all_real_crowns(algorithm):
     assert DEFAULT_GEOJSON.read_bytes()==before
 
 
+@needs_crowns
 def test_exact_output_subdivision_for_greene_t_junction():
     doc=json.loads(DEFAULT_GEOJSON.read_bytes())
     result=partition_geojson(doc,region_ids=[47])[0]
@@ -136,7 +141,7 @@ def test_constructed_scaling_geometry(feature_index,algorithm):
 def test_fixture_generator_reproducible(tmp_path):
     source=ROOT/"tests/fixtures/partition/partition_cases.geojson"
     target=tmp_path/"generated.geojson"
-    subprocess.run([sys.executable,"-B",str(ROOT/"experiments/trials/convex_partition/code/generate_partition_fixtures.py"),
+    subprocess.run([sys.executable,"-B",str(ROOT/"tests/fixtures/partition/generate_partition_fixtures.py"),
                     "--out",str(target)],check=True,capture_output=True)
     assert source.read_bytes()==target.read_bytes()
 
