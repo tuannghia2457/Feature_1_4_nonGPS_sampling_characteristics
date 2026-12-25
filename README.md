@@ -8,7 +8,7 @@ Code, aerial images and run logs of the paper. The method finds the position of 
 
 1. **Crowns.** Otsu's threshold separates the tree canopy from the background. Each crown is replaced by its convex hull.
 2. **Vertices.** The hulls are the sites of a generalized Voronoi diagram. Its order-three vertices, the points whose three nearest crowns are equally far away, are the points to describe. Vertices closer than τ_s = 20 px form a cluster, and the medoid of each cluster is kept. On Rung Sac 2, vertices inside the river are removed, and points on the river bank that are equally far from their two nearest crowns are added. Image R has 275 vertices for Rung Sac 1 and 98 for Rung Sac 2.
-3. **Descriptor.** A disk of radius R = 80 px (16 m on the 0.20 m/px grid) around each vertex is split into 4 rings and 16 sectors. Each of the 64 cells holds two integrals: the canopy area (W_geom) and the brightness over the canopy (W_app). The descriptor W_geom ⊕ W_app has 128 values.
+3. **Descriptor.** A disk of radius R = 80 px (16 m on the 0.20 m/px grid) around each vertex is split into 4 rings and 16 sectors. Each of the 64 cells holds two integrals: the occupancy Φ (W_geom) and the product gΦ (W_app). Φ is a clipped excess-green index with values from 0 to 1, and g is the normalized gray level. The descriptor W_geom ⊕ W_app has 128 values.
 4. **Matching.** Query vertices are compared with the vertices of image R by the weighted distance D_W² = λ_g ‖ΔW_geom‖² + λ_a ‖ΔW_app‖², with λ_g = 1 and λ_a = 0.5. The closest pair gives the position of the image centre on the map.
 
 Each query image is rotated north-up with its compass heading and resampled **once**, to the ground footprint computed from the altitude and field of view in its EXIF data (multiple 1.00). There is no search over scales. The camera GPS is used only to score the results.
@@ -26,7 +26,7 @@ Run every command from the repository root, after the changes listed under [Repr
 | Table 1, McNemar test | [`paper_outputs/make_paper_outputs.py`](experiments/paper_outputs/make_paper_outputs.py) | `python -B -m experiments.paper_outputs.make_paper_outputs` | [`summary.md`](experiments/paper_outputs/summary.md) |
 | Table 2 | [`single_scale/lambda_sweep/sweep.py`](experiments/single_scale/lambda_sweep/sweep.py) | `python -B -m experiments.single_scale.lambda_sweep.sweep` | [`summary.md`](experiments/single_scale/lambda_sweep/runs/run/summary.md), [`sweep_single_scale.csv`](experiments/single_scale/lambda_sweep/runs/run/sweep_single_scale.csv) |
 | Figure 1 and the Can Gio example (Section 4.2) | not included | – | The source image and its descriptors are not in this repository. |
-| Figure 2 | not recorded | – | The saved runs do not say which script made this figure. |
+| Figure 2 | [`rung_sac/reference_descriptor_regions_figure.py`](experiments/rung_sac/reference_descriptor_regions_figure.py) | `python -B -m experiments.rung_sac.reference_descriptor_regions_figure --database experiments/rung_sac_1/runs/database/run/tau_s_20px_R_80px --reference data/Rung_Sac_1/Rung_Sac_demo.png` | The image is not stored here. Its 275 vertices are in [`candidate_coordinates.csv`](experiments/rung_sac_1/runs/database/run/tau_s_20px_R_80px/candidate_coordinates.csv). The script also prints a title above the figure, which the paper leaves out. |
 | Figure 3 | [`paper_outputs/make_paper_outputs.py`](experiments/paper_outputs/make_paper_outputs.py) | `python -B -m experiments.paper_outputs.make_paper_outputs` | [`Figure_3.pdf`](experiments/paper_outputs/Figure_3.pdf), [`Figure_3.png`](experiments/paper_outputs/Figure_3.png) |
 
 ## Results
@@ -45,7 +45,7 @@ Errors are distances to the camera GPS. They are measured from the estimated ima
 | Rung Sac 2 | DenseUAV | 4/14 | 8/14 | 13/14 | 16.23 | 86.68 | 6/14 [21, 67] % |
 
 - The McNemar test on R@1 gives mid-p = 0.0075 on Rung Sac 1 and 0.7266 on Rung Sac 2, so the two methods differ significantly only on Rung Sac 1.
-- The DenseUAV rows use a model fine-tuned on the other Rung Sac set. Without fine-tuning, its R@1 is 4.2 % on Rung Sac 1 and 28.6 % on Rung Sac 2.
+- The DenseUAV rows use a model fine-tuned on the other Rung Sac set. Without fine-tuning, its R@1 is 4.2 % on Rung Sac 1 and 28.6 % on Rung Sac 2, against 83.48 % on DenseUAV's own test set ([log](experiments/denseUAV/runs/logs/denseuav_test_baseline.log)).
 
 **Table 2.** Effect of the weight ratio r = λ_a / λ_g on our method, at the same query scale.
 

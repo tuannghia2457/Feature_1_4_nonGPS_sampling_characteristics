@@ -6,7 +6,7 @@ This file lists the saved runs behind the paper *Generalized Voronoi–Integral 
 
 **Status**
 
-- **used in the paper**: the run gives numbers or images for Table 1, Table 2, Figure 3, the McNemar test or the zero-shot R@1, or it is a step that led to them.
+- **used in the paper**: the run gives numbers or images for Table 1, Table 2, Figure 2, Figure 3, the McNemar test or an R@1 quoted in the text, or it is a step that led to them.
 - **not used in the paper**: checks and earlier experiments, mainly the search over 15 scales (ours and DenseUAV), the fixed scale 0.80 and the median-heading variant. The paper uses one query scale, 1.00 × the footprint computed from EXIF.
 - **invalid run**: the model learned nothing because of a wrong batch size.
 
@@ -19,7 +19,7 @@ Paths and scripts are relative to `experiments/`. Dates are the file dates of th
 | [`single_scale/runs/run_20261211_074111.log`](experiments/single_scale/runs/run_20261211_074111.log) | 2026-12-11 | `single_scale/run.py` | Console log of the two runs above | Table 1 | used in the paper |
 | [`single_scale/lambda_sweep/runs/run/`](experiments/single_scale/lambda_sweep/runs/run/) | 2026-12-23 | `single_scale/lambda_sweep/sweep.py` | Sweep of r = λ_a / λ_g at scale 1.00 on both sets | Table 2 | used in the paper |
 | [`paper_outputs/`](experiments/paper_outputs/) | 2026-12-23 | `paper_outputs/make_paper_outputs.py` | Table 1 recomputed from the saved per-image files, McNemar test, per-image error table, Figure 3 | Figure 3; McNemar test; check of Table 1 | used in the paper |
-| [`rung_sac_1/runs/database/run/`](experiments/rung_sac_1/runs/database/run/) | 2026-11-21 | `rung_sac_1/build_database.py` | Reference database of Rung Sac 1: 275 vertices | Tables 1 and 2 | used in the paper |
+| [`rung_sac_1/runs/database/run/`](experiments/rung_sac_1/runs/database/run/) | 2026-11-21 | `rung_sac_1/build_database.py` | Reference database of Rung Sac 1: 275 vertices | Tables 1 and 2, Figure 2 | used in the paper |
 | [`rung_sac_1/runs/database/raw_vertices/`](experiments/rung_sac_1/runs/database/raw_vertices/) | 2026-11-21 | `rung_sac_1/build_database.py` | The 4,625 Voronoi vertices of image R before clustering | Input of the database above | used in the paper |
 | [`rung_sac_1/runs/logs/build_database_no_river.log`](experiments/rung_sac_1/runs/logs/build_database_no_river.log) | 2026-11-21 | `rung_sac_1/build_database.py` | Log of the build with the river step off, the setting of the database above. The log calls the folder `run_2`; on disk it is `run` | Tables 1 and 2 | used in the paper |
 | [`rung_sac_2/runs/database/run/`](experiments/rung_sac_2/runs/database/run/) | 2026-11-20 | `rung_sac_2/build_database.py` | Reference databases of Rung Sac 2 for nine (τ_s, R) pairs. The paper uses only `tau_s_20px_R_80px`: 98 vertices, 87 from crowns and 11 on the river bank | Tables 1 and 2 | used in the paper |
@@ -58,7 +58,7 @@ Paths and scripts are relative to `experiments/`. Dates are the file dates of th
 | [`denseUAV/runs/report/run/`](experiments/denseUAV/runs/report/run/) | 2026-11-22 | `denseUAV/report_figures.py` | Earlier figures that compare DenseUAV with our 15-scale search | – | not used in the paper |
 | [`denseUAV/runs/localization/demo2_scratch_demo1/run/`](experiments/denseUAV/runs/localization/demo2_scratch_demo1/run/) | 2026-11-21 | `denseUAV/run_features.sh` | Rankings of a DenseUAV model trained on Rung Sac 1 only, starting from ImageNet weights | – | not used in the paper |
 | [`denseUAV/runs/logs/finetune_scratch_demo1_20261121_192910.log`](experiments/denseUAV/runs/logs/finetune_scratch_demo1_20261121_192910.log) | 2026-11-21 | `denseUAV/run_finetune.sh` | Training log of that model | – | not used in the paper |
-| [`denseUAV/runs/denseuav_test/baseline/run/`](experiments/denseUAV/runs/denseuav_test/baseline/run/), [`logs/denseuav_test_baseline.log`](experiments/denseUAV/runs/logs/denseuav_test_baseline.log) | 2026-11-21 | `denseUAV/run_denseuav_test.sh` | Check of the trained baseline on DenseUAV's own test split: R@1 83.48 % | – | not used in the paper |
+| [`denseUAV/runs/denseuav_test/baseline/run/`](experiments/denseUAV/runs/denseuav_test/baseline/run/), [`logs/denseuav_test_baseline.log`](experiments/denseUAV/runs/logs/denseuav_test_baseline.log) | 2026-11-21 | `denseUAV/run_denseuav_test.sh` | Check of the trained baseline on DenseUAV's own test split: R@1 83.48 % | Section 4.3 (83 %) | used in the paper |
 | [`denseUAV/runs/logs/stage_b_20261121_181010.log`](experiments/denseUAV/runs/logs/stage_b_20261121_181010.log) | 2026-11-21 | `denseUAV/run_stage_b.sh` | A first start that only waited for the baseline checkpoint | – | not used in the paper |
 | [`denseUAV/runs/localization/demo1_finetuned_demo2/run/`](experiments/denseUAV/runs/localization/demo1_finetuned_demo2/run/) | 2026-11-21 | `denseUAV/run_features.sh` | DenseUAV "fine-tuned" on Rung Sac 2 with batch 16. DenseUAV skips every batch smaller than the batch size and the set has 14 classes, so no step was trained. Replaced by `run_2` with batch 7 | – | invalid run |
 | [`denseUAV/runs/evaluation/run_5/`](experiments/denseUAV/runs/evaluation/run_5/) | 2026-11-21 | `denseUAV/evaluate.py` | Scores of the invalid run; its fine-tuned row equals the zero-shot row. Replaced by `run_6` | – | invalid run |
