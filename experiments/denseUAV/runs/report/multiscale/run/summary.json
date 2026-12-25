@@ -1,0 +1,90 @@
+{
+  "rung_sac_2": {
+    "queries": 14,
+    "gallery_tiles": 2998,
+    "denseuav_r_at_1": 5,
+    "denseuav_r_at_1_wilson95": [
+      0.1634473175355414,
+      0.612355768960926
+    ],
+    "feature4_r_at_1": 13,
+    "feature4_r_at_1_wilson95": [
+      0.6853129557584889,
+      0.9872777847521093
+    ],
+    "within_10_m": 4,
+    "within_20_m": 7,
+    "within_50_m": 13,
+    "median_m": 19.529637067438586,
+    "max_m": 101.6292413926476,
+    "evaluate_r_at_1": 0.35714285714285715,
+    "evaluate_r_at_5": 0.7857142857142857,
+    "evaluate_r_at_10": 0.9285714285714286,
+    "chosen_multiples": {
+      "0.725": 1,
+      "0.800": 1,
+      "0.900": 1,
+      "0.925": 1,
+      "1.000": 10
+    },
+    "mcnemar": {
+      "only_denseuav_correct": 0,
+      "only_feature4_correct": 8,
+      "mid_p": 0.003906249999999993
+    },
+    "feature4": {
+      "r_at_1": 0.9285714285714286,
+      "source": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/rung_sac_2/runs/localization/scale_search_tau_s_20px_R_80px/run"
+    },
+    "inference_time": "Test complete in 0m 25s",
+    "denseuav_run": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/localization/demo2_finetuned_demo1_multiscale/run",
+    "evaluation": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/evaluation/run_7",
+    "label": "DenseUAV fine-tuned on demo 1, 15 scales"
+  },
+  "rung_sac_1": {
+    "queries": 48,
+    "gallery_tiles": 11200,
+    "denseuav_r_at_1": 16,
+    "denseuav_r_at_1_wilson95": [
+      0.21676780694818568,
+      0.4745989029405201
+    ],
+    "feature4_r_at_1": 46,
+    "feature4_r_at_1_wilson95": [
+      0.8602434412954456,
+      0.9884981065106133
+    ],
+    "within_10_m": 13,
+    "within_20_m": 20,
+    "within_50_m": 24,
+    "median_m": 56.26668215366924,
+    "max_m": 560.8620706092349,
+    "evaluate_r_at_1": 0.3333333333333333,
+    "evaluate_r_at_5": 0.5,
+    "evaluate_r_at_10": 0.6666666666666666,
+    "chosen_multiples": {
+      "0.650": 2,
+      "0.700": 1,
+      "0.725": 2,
+      "0.775": 2,
+      "0.800": 8,
+      "0.825": 14,
+      "0.850": 12,
+      "0.875": 5,
+      "0.900": 2
+    },
+    "mcnemar": {
+      "only_denseuav_correct": 0,
+      "only_feature4_correct": 30,
+      "mid_p": 9.313225746154769e-10
+    },
+    "feature4": {
+      "r_at_1": 0.9583333333333334,
+      "source": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/rung_sac_1/runs/localization/scale_search_tau_s_20px_R_80px/run"
+    },
+    "inference_time": "Test complete in 2m 29s",
+    "denseuav_run": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/localization/demo1_finetuned_demo2_multiscale/run",
+    "evaluation": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/evaluation/run_8",
+    "label": "DenseUAV fine-tuned on demo 2, 15 scales"
+  }
+}

@@ -1,3 +1,5 @@
+> **Older notes.** The localization results on this page come from a search over 15 scales and from fixed scales such as 0.80. The numbers of the paper are in the [root README](../../README.md).
+
 # Descriptor tích phân có yếu tố xác suất (2026-12-23)
 
 Thử thay tích phân tất định của Feature 4 bằng kỳ vọng và phương sai của tích phân một trường tán cây ngẫu nhiên. Định nghĩa, chứng minh và các xấp xỉ: [THEORY.md](THEORY.md). Đây là phần mở rộng, không có trong bản thảo; `core/`, `cpp/` và `python/gvd_uav/` không đổi. Mọi thứ của thử nghiệm nằm trong thư mục này.

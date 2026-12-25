@@ -1,0 +1,18 @@
+{
+  "queries": 14,
+  "within_10": 2,
+  "within_20": 10,
+  "within_50": 12,
+  "median_m": 14.031387791929575,
+  "max_m": 173.38160599893584,
+  "r_at_1": 7,
+  "seconds_per_query_mean": 55.266485538599746,
+  "seconds_per_query_median": 53.940983505919576,
+  "pool_wall_seconds": 119.53973829373717,
+  "workers": 8,
+  "load_average_at_start": [
+    56.779296875,
+    48.9453125,
+    44.0322265625
+  ]
+}

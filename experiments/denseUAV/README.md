@@ -1,3 +1,5 @@
+> **Older notes.** The "Feature 4" results on this page come from a search over 15 scales. The numbers of the paper are in the [root README](../../README.md).
+
 # So sánh Feature 4 với DenseUAV trên Rừng Sác (2026-11-21)
 
 **DenseUAV** ([Dai et al., IEEE TIP 2024](https://arxiv.org/abs/2201.09201); mã ở `/workspace/DenseUAV/DenseUAV`) định vị bằng truy xuất ảnh: mạng ViT-S biến ảnh drone và từng ô ảnh vệ tinh thành vector 512 chiều. Ô có cosine lớn nhất là vị trí. Mạng phải được huấn luyện.

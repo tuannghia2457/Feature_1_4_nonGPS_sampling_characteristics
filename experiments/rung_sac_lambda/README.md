@@ -1,3 +1,5 @@
+> **Older notes.** This weight sweep uses a search over 15 scales and the fixed scale 0.80. The numbers of the paper are in the [root README](../../README.md).
+
 # Rừng Sác: quét tỉ lệ trọng số λa / λg trên hai tập (demo 1: 48 ảnh, demo 2: 14 ảnh)
 
 Chỉ r = λa / λg ảnh hưởng tới argmin D_W (nhân cả hai trọng số với một hằng số không đổi kết quả), nên giữ λg = 1 và quét r. r = 0 là chỉ hình học, r = ∞ là chỉ bề ngoài, r = 0,5 là cấu hình hiện tại, r = 2 là λg = 0,5, λa = 1. Database, bộ đệm đỉnh thô, góc xoay (360 − FlightYawDegree) và 15 bội số 0,65–1,00 dùng lại nguyên của `rung_sac_1` và `rung_sac_2`, τ_s = 20 px, R = 80 px. Sai số là tâm ảnh ước lượng so với GPS camera. Script: [lambda_sweep.py](lambda_sweep.py).

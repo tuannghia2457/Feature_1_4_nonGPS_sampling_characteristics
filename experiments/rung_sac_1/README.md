@@ -1,3 +1,5 @@
+> **Older notes.** The localization results on this page come from a search over 15 scales and from fixed scales such as 0.80. The numbers of the paper are in the [root README](../../README.md).
+
 # Rừng Sác demo 1 — 48 ảnh query trên server Linux (2026-11-21)
 
 Dữ liệu: ảnh R `Dataset/Rung_Sac_1/Rung_Sac_demo.png` (dải hẹp, lưới làm việc 1159 × 3798 px ở 0,20 m/px, 1 593 768 pixel hợp lệ; 63,8 % lưới là NoData trắng) và 48 ảnh query `Dataset/Rung_Sac_1/Rung_Sac_Demo_1/DJI_0282–0329.JPG`. Đây là cùng bộ dữ liệu với [`rung_sac`](../rung_sac/README.md) (cùng SHA-256 ảnh R); thư mục này chạy lại pipeline của [`rung_sac_2`](../rung_sac_2/README.md) trên server Linux. Mã dùng lại hàm của `rung_sac` và `rung_sac_2`, không đổi thuật toán.

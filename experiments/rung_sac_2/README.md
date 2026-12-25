@@ -1,3 +1,5 @@
+> **Older notes.** The localization results on this page come from a search over 15 scales and from fixed scales such as 0.80. The numbers of the paper are in the [root README](../../README.md).
+
 # Rừng Sác demo 2 — database tham chiếu có xử lý sông (2026-11-20)
 
 Dữ liệu: ảnh R `Dataset/Rung_Sac_demo_2.png` (lưới làm việc 1108 × 844 px ở 0,20 m/px, 460 419 pixel hợp lệ) và 14 ảnh query `Dataset/Rung_Sac_Demo_2/DJI_0027–0040.JPG`. Thư mục này kiểm thử lại pipeline Rừng Sác trên bộ dữ liệu mới; mã dùng lại hàm của [`rung_sac`](../rung_sac/README.md) và không đổi thuật toán ở đó.

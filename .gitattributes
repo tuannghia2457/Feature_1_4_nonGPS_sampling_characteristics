@@ -6,5 +6,19 @@
 /experiments/algo_1/testing/08_localization/runs/trials/rung_sac/** -text
 /experiments/rungvivu/runs/** -text
 
+# The same for the saved runs behind the paper (see LOGS.md): stored byte for byte.
+/experiments/paper_outputs/** -text
+/experiments/single_scale/runs/** -text
+/experiments/single_scale/lambda_sweep/runs/** -text
+/experiments/denseUAV/runs/** -text
+/experiments/rung_sac_1/runs/** -text
+/experiments/rung_sac_2/runs/** -text
+/experiments/rung_sac_lambda/runs/** -text
+
 # Shell scripts run on Linux workspaces; keep LF on Windows checkouts.
 *.sh text eol=lf
+
+# The two Rung Sac orthomosaics (image R) are stored with Git LFS.
+data/**/*.png filter=lfs diff=lfs merge=lfs -text
+# Small sample image tracked before LFS; it stays a normal Git file.
+data/queries/*.png !filter !diff !merge text=auto

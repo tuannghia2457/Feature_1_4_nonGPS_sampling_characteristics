@@ -1,0 +1,70 @@
+Started 2026-12-11T07:49:54+00:00
+Searching for GVD vertices from 297 canopy hulls
+Searching for GVD vertices from 296 canopy hulls
+Searching for GVD vertices from 295 canopy hulls
+Searching for GVD vertices from 299 canopy hulls
+Searching for GVD vertices from 310 canopy hulls
+Searching for GVD vertices from 325 canopy hulls
+Searching for GVD vertices from 298 canopy hulls
+Searching for GVD vertices from 312 canopy hulls
+Searching for GVD vertices from 287 canopy hulls
+Searching for GVD vertices from 284 canopy hulls
+Searching for GVD vertices from 303 canopy hulls
+Searching for GVD vertices from 301 canopy hulls
+Searching for GVD vertices from 295 canopy hulls
+Searching for GVD vertices from 285 canopy hulls
+Searching for GVD vertices from 275 canopy hulls
+Searching for GVD vertices from 273 canopy hulls
+Searching for GVD vertices from 286 canopy hulls
+Searching for GVD vertices from 297 canopy hulls
+Searching for GVD vertices from 292 canopy hulls
+Searching for GVD vertices from 288 canopy hulls
+Searching for GVD vertices from 266 canopy hulls
+Searching for GVD vertices from 296 canopy hulls
+Searching for GVD vertices from 305 canopy hulls
+Searching for GVD vertices from 298 canopy hulls
+Searching for GVD vertices from 286 canopy hulls
+Searching for GVD vertices from 307 canopy hulls
+Searching for GVD vertices from 310 canopy hulls
+Searching for GVD vertices from 317 canopy hulls
+Searching for GVD vertices from 308 canopy hulls
+Searching for GVD vertices from 314 canopy hulls
+Searching for GVD vertices from 291 canopy hulls
+Searching for GVD vertices from 307 canopy hulls
+Searching for GVD vertices from 298 canopy hulls
+Searching for GVD vertices from 292 canopy hulls
+Searching for GVD vertices from 297 canopy hulls
+Searching for GVD vertices from 313 canopy hulls
+Searching for GVD vertices from 307 canopy hulls
+Searching for GVD vertices from 310 canopy hulls
+Searching for GVD vertices from 308 canopy hulls
+Searching for GVD vertices from 299 canopy hulls
+Searching for GVD vertices from 275 canopy hulls
+Searching for GVD vertices from 275 canopy hulls
+Searching for GVD vertices from 268 canopy hulls
+Searching for GVD vertices from 289 canopy hulls
+Searching for GVD vertices from 305 canopy hulls
+Searching for GVD vertices from 286 canopy hulls
+Searching for GVD vertices from 305 canopy hulls
+Searching for GVD vertices from 313 canopy hulls
+rung_sac_1: frozen /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/single_scale/runs/multiple_1.000/median_yaw/rung_sac_1/run
+rung_sac_1: evaluation /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/single_scale/runs/multiple_1.000/median_yaw/rung_sac_1/run/evaluation/run
+{
+ "queries": 48,
+ "within_10": 16,
+ "within_20": 19,
+ "within_50": 25,
+ "median_m": 42.88832658175464,
+ "max_m": 601.7293512444064,
+ "r_at_1": 18,
+ "seconds_per_query_mean": 57.428178240545094,
+ "seconds_per_query_median": 59.096854999661446,
+ "pool_wall_seconds": 365.7329733707011,
+ "workers": 8,
+ "load_average_at_start": [
+  60.779296875,
+  62.1240234375,
+  54.71875
+ ]
+}
+Finished 2026-12-11T07:56:15+00:00 exit 0

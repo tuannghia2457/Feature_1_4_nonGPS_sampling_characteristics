@@ -1,0 +1,104 @@
+Started 2026-12-11T07:41:11+00:00 load 43.73 43.89 41.91 27/17238 1822830
+Searching for GVD vertices from 38 canopy hulls
+Searching for GVD vertices from 34 canopy hulls
+Searching for GVD vertices from 46 canopy hulls
+Searching for GVD vertices from 35 canopy hulls
+Searching for GVD vertices from 56 canopy hulls
+Searching for GVD vertices from 30 canopy hulls
+Searching for GVD vertices from 49 canopy hulls
+Searching for GVD vertices from 50 canopy hulls
+Searching for GVD vertices from 38 canopy hulls
+Searching for GVD vertices from 57 canopy hulls
+Searching for GVD vertices from 101 canopy hulls
+Searching for GVD vertices from 143 canopy hulls
+Searching for GVD vertices from 127 canopy hulls
+Searching for GVD vertices from 135 canopy hulls
+rung_sac_2: frozen /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/single_scale/runs/multiple_1.000/rung_sac_2/run
+rung_sac_2: evaluation /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/single_scale/runs/multiple_1.000/rung_sac_2/run/evaluation/run
+{
+ "queries": 14,
+ "within_10": 2,
+ "within_20": 10,
+ "within_50": 12,
+ "median_m": 14.031387791929575,
+ "max_m": 173.38160599893584,
+ "r_at_1": 7,
+ "seconds_per_query_mean": 55.266485538599746,
+ "seconds_per_query_median": 53.940983505919576,
+ "pool_wall_seconds": 119.53973829373717,
+ "workers": 8,
+ "load_average_at_start": [
+  56.779296875,
+  48.9453125,
+  44.0322265625
+ ]
+}
+Searching for GVD vertices from 311 canopy hulls
+Searching for GVD vertices from 288 canopy hulls
+Searching for GVD vertices from 310 canopy hulls
+Searching for GVD vertices from 296 canopy hulls
+Searching for GVD vertices from 316 canopy hulls
+Searching for GVD vertices from 294 canopy hulls
+Searching for GVD vertices from 298 canopy hulls
+Searching for GVD vertices from 305 canopy hulls
+Searching for GVD vertices from 287 canopy hulls
+Searching for GVD vertices from 295 canopy hulls
+Searching for GVD vertices from 303 canopy hulls
+Searching for GVD vertices from 301 canopy hulls
+Searching for GVD vertices from 285 canopy hulls
+Searching for GVD vertices from 295 canopy hulls
+Searching for GVD vertices from 275 canopy hulls
+Searching for GVD vertices from 280 canopy hulls
+Searching for GVD vertices from 286 canopy hulls
+Searching for GVD vertices from 302 canopy hulls
+Searching for GVD vertices from 296 canopy hulls
+Searching for GVD vertices from 307 canopy hulls
+Searching for GVD vertices from 296 canopy hulls
+Searching for GVD vertices from 305 canopy hulls
+Searching for GVD vertices from 273 canopy hulls
+Searching for GVD vertices from 298 canopy hulls
+Searching for GVD vertices from 286 canopy hulls
+Searching for GVD vertices from 285 canopy hulls
+Searching for GVD vertices from 307 canopy hulls
+Searching for GVD vertices from 317 canopy hulls
+Searching for GVD vertices from 308 canopy hulls
+Searching for GVD vertices from 307 canopy hulls
+Searching for GVD vertices from 313 canopy hulls
+Searching for GVD vertices from 286 canopy hulls
+Searching for GVD vertices from 302 canopy hulls
+Searching for GVD vertices from 292 canopy hulls
+Searching for GVD vertices from 313 canopy hulls
+Searching for GVD vertices from 297 canopy hulls
+Searching for GVD vertices from 307 canopy hulls
+Searching for GVD vertices from 310 canopy hulls
+Searching for GVD vertices from 308 canopy hulls
+Searching for GVD vertices from 308 canopy hulls
+Searching for GVD vertices from 275 canopy hulls
+Searching for GVD vertices from 278 canopy hulls
+Searching for GVD vertices from 268 canopy hulls
+Searching for GVD vertices from 289 canopy hulls
+Searching for GVD vertices from 287 canopy hulls
+Searching for GVD vertices from 305 canopy hulls
+Searching for GVD vertices from 313 canopy hulls
+Searching for GVD vertices from 295 canopy hulls
+rung_sac_1: frozen /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/single_scale/runs/multiple_1.000/rung_sac_1/run
+rung_sac_1: evaluation /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/single_scale/runs/multiple_1.000/rung_sac_1/run/evaluation/run
+{
+ "queries": 48,
+ "within_10": 19,
+ "within_20": 22,
+ "within_50": 27,
+ "median_m": 34.071252134666906,
+ "max_m": 601.7293512444064,
+ "r_at_1": 20,
+ "seconds_per_query_mean": 59.38584002153948,
+ "seconds_per_query_median": 59.763148698955774,
+ "pool_wall_seconds": 366.3479854427278,
+ "workers": 8,
+ "load_average_at_start": [
+  63.74169921875,
+  59.2197265625,
+  50.4306640625
+ ]
+}
+Finished 2026-12-11T07:49:48+00:00 exit 0

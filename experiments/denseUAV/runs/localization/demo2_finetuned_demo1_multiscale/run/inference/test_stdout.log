@@ -1,0 +1,137 @@
+/workspace/DenseUAV/DenseUAV/models/Backbone/cvt.py:553: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or pretrained_layers[0] is '*'
+ft_demo1_from_baseline
+We use the scale: 1
+-------test-----------
+这是/workspace/DenseUAV/DenseUAV/checkpoints/ft_demo1_from_baseline/net_119.pth的结果
+3 -> 1:
+drone -> satellite
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:03<00:00,  3.63s/it]Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000002ed961b00055222'
+100%|██████████| 1/1 [00:03<00:00,  3.73s/it]
+  0%|          | 0/188 [00:00<?, ?it/s]  1%|          | 1/188 [00:01<03:08,  1.01s/it]  1%|          | 2/188 [00:01<01:41,  1.83it/s]  2%|▏         | 4/188 [00:01<00:46,  3.99it/s]  3%|▎         | 6/188 [00:01<00:33,  5.49it/s]  4%|▎         | 7/188 [00:01<00:30,  5.85it/s]  4%|▍         | 8/188 [00:01<00:31,  5.69it/s]  5%|▍         | 9/188 [00:02<00:30,  5.96it/s]  5%|▌         | 10/188 [00:02<00:30,  5.77it/s]  6%|▌         | 11/188 [00:02<00:28,  6.27it/s]  6%|▋         | 12/188 [00:02<00:25,  6.82it/s]  7%|▋         | 13/188 [00:02<00:24,  7.01it/s]  7%|▋         | 14/188 [00:02<00:22,  7.66it/s]  8%|▊         | 15/188 [00:02<00:21,  7.88it/s]  9%|▊         | 16/188 [00:02<00:22,  7.56it/s]  9%|▉         | 17/188 [00:03<00:21,  8.14it/s] 10%|█         | 19/188 [00:03<00:18,  9.10it/s] 11%|█         | 20/188 [00:03<00:18,  9.13it/s] 12%|█▏        | 22/188 [00:03<00:16,  9.96it/s] 13%|█▎        | 24/188 [00:03<00:15, 10.83it/s] 14%|█▍        | 26/188 [00:03<00:13, 11.73it/s] 15%|█▍        | 28/188 [00:04<00:13, 11.88it/s] 16%|█▌        | 30/188 [00:04<00:13, 12.04it/s] 17%|█▋        | 32/188 [00:04<00:13, 11.48it/s] 18%|█▊        | 34/188 [00:04<00:15, 10.20it/s] 19%|█▉        | 36/188 [00:04<00:15, 10.00it/s] 20%|██        | 38/188 [00:05<00:16,  9.20it/s] 21%|██        | 39/188 [00:05<00:16,  9.22it/s] 22%|██▏       | 41/188 [00:05<00:14,  9.88it/s] 23%|██▎       | 43/188 [00:05<00:15,  9.35it/s] 24%|██▍       | 45/188 [00:05<00:14, 10.06it/s] 25%|██▌       | 47/188 [00:05<00:13, 10.30it/s] 26%|██▌       | 49/188 [00:06<00:13, 10.44it/s] 27%|██▋       | 51/188 [00:06<00:12, 10.95it/s] 28%|██▊       | 53/188 [00:06<00:13, 10.23it/s] 29%|██▉       | 55/188 [00:06<00:12, 10.79it/s] 30%|███       | 57/188 [00:06<00:12, 10.88it/s] 31%|███▏      | 59/188 [00:07<00:11, 10.89it/s] 32%|███▏      | 61/188 [00:07<00:11, 11.14it/s] 34%|███▎      | 63/188 [00:07<00:12, 10.18it/s] 35%|███▍      | 65/188 [00:07<00:12,  9.52it/s] 35%|███▌      | 66/188 [00:07<00:13,  9.37it/s] 36%|███▌      | 68/188 [00:08<00:12,  9.88it/s] 37%|███▋      | 69/188 [00:08<00:12,  9.85it/s] 38%|███▊      | 71/188 [00:08<00:11, 10.38it/s] 39%|███▉      | 73/188 [00:08<00:11, 10.19it/s] 40%|███▉      | 75/188 [00:08<00:10, 10.81it/s] 41%|████      | 77/188 [00:08<00:11,  9.99it/s] 42%|████▏     | 79/188 [00:09<00:11,  9.30it/s] 43%|████▎     | 80/188 [00:09<00:11,  9.05it/s] 44%|████▎     | 82/188 [00:09<00:11,  9.14it/s] 44%|████▍     | 83/188 [00:09<00:11,  9.06it/s] 45%|████▌     | 85/188 [00:09<00:10,  9.73it/s] 46%|████▌     | 86/188 [00:09<00:11,  8.66it/s] 46%|████▋     | 87/188 [00:10<00:11,  8.51it/s] 47%|████▋     | 88/188 [00:10<00:11,  8.45it/s] 47%|████▋     | 89/188 [00:10<00:11,  8.36it/s] 48%|████▊     | 90/188 [00:10<00:11,  8.26it/s] 48%|████▊     | 91/188 [00:10<00:13,  7.14it/s] 49%|████▉     | 92/188 [00:10<00:14,  6.43it/s] 49%|████▉     | 93/188 [00:10<00:15,  6.18it/s] 50%|█████     | 94/188 [00:11<00:15,  6.15it/s] 51%|█████     | 95/188 [00:11<00:14,  6.52it/s] 51%|█████     | 96/188 [00:11<00:14,  6.56it/s] 52%|█████▏    | 97/188 [00:11<00:13,  6.81it/s] 52%|█████▏    | 98/188 [00:11<00:13,  6.89it/s] 53%|█████▎    | 99/188 [00:11<00:13,  6.48it/s] 53%|█████▎    | 100/188 [00:12<00:13,  6.52it/s] 54%|█████▎    | 101/188 [00:12<00:14,  6.20it/s] 55%|█████▍    | 103/188 [00:12<00:11,  7.52it/s] 56%|█████▌    | 105/188 [00:12<00:09,  8.76it/s] 57%|█████▋    | 107/188 [00:12<00:08,  9.65it/s] 58%|█████▊    | 109/188 [00:12<00:07, 10.31it/s] 59%|█████▉    | 111/188 [00:13<00:07, 10.89it/s] 60%|██████    | 113/188 [00:13<00:06, 11.33it/s] 61%|██████    | 115/188 [00:13<00:06, 10.70it/s] 62%|██████▏   | 117/188 [00:13<00:06, 11.32it/s] 63%|██████▎   | 119/188 [00:13<00:06, 10.95it/s] 64%|██████▍   | 121/188 [00:13<00:06, 10.94it/s] 65%|██████▌   | 123/188 [00:14<00:06, 10.69it/s] 66%|██████▋   | 125/188 [00:14<00:05, 10.95it/s] 68%|██████▊   | 127/188 [00:14<00:05, 10.56it/s] 69%|██████▊   | 129/188 [00:14<00:06,  9.73it/s] 69%|██████▉   | 130/188 [00:14<00:06,  9.40it/s] 70%|██████▉   | 131/188 [00:15<00:06,  9.24it/s] 70%|███████   | 132/188 [00:15<00:06,  8.81it/s] 71%|███████   | 133/188 [00:15<00:06,  9.02it/s] 72%|███████▏  | 135/188 [00:15<00:05,  9.96it/s] 73%|███████▎  | 137/188 [00:15<00:05, 10.18it/s] 74%|███████▍  | 139/188 [00:15<00:04, 10.71it/s] 75%|███████▌  | 141/188 [00:15<00:04, 10.51it/s] 76%|███████▌  | 143/188 [00:16<00:04,  9.82it/s] 77%|███████▋  | 145/188 [00:16<00:04,  9.94it/s] 78%|███████▊  | 147/188 [00:16<00:04,  9.88it/s] 79%|███████▊  | 148/188 [00:16<00:04,  9.72it/s] 80%|███████▉  | 150/188 [00:16<00:03, 10.22it/s] 81%|████████  | 152/188 [00:17<00:03, 10.37it/s] 82%|████████▏ | 154/188 [00:17<00:03, 10.69it/s] 83%|████████▎ | 156/188 [00:17<00:02, 10.91it/s] 84%|████████▍ | 158/188 [00:17<00:03,  9.83it/s] 85%|████████▌ | 160/188 [00:17<00:02,  9.63it/s] 86%|████████▌ | 162/188 [00:18<00:02,  9.96it/s] 87%|████████▋ | 164/188 [00:18<00:02, 10.17it/s] 88%|████████▊ | 166/188 [00:18<00:02, 10.27it/s] 89%|████████▉ | 168/188 [00:18<00:01, 10.19it/s] 90%|█████████ | 170/188 [00:18<00:01, 10.05it/s] 91%|█████████▏| 172/188 [00:19<00:01, 10.34it/s] 93%|█████████▎| 174/188 [00:19<00:01, 10.60it/s] 94%|█████████▎| 176/188 [00:19<00:01, 10.58it/s] 95%|█████████▍| 178/188 [00:19<00:00, 10.57it/s] 96%|█████████▌| 180/188 [00:19<00:00, 10.88it/s] 97%|█████████▋| 182/188 [00:19<00:00, 11.30it/s] 98%|█████████▊| 184/188 [00:20<00:00, 11.44it/s] 99%|█████████▉| 186/188 [00:20<00:00, 11.66it/s]100%|██████████| 188/188 [00:20<00:00,  7.45it/s]Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000002ed961c00055223'
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000002ed962200055225'
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000002ed962500055224'
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000002ed961e0005522a'
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000002ed962600055228'
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000002ed962800055229'
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000002ed962a00055227'
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000002ed962000055226'
+100%|██████████| 188/188 [00:20<00:00,  9.00it/s]
+Test complete in 0m 25s

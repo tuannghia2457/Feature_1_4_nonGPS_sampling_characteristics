@@ -1,0 +1,96 @@
+{
+  "config": {
+    "label": "demo2_to_demo1",
+    "train": {
+      "name": "train_demo2",
+      "queries": "/workspace/Feature4/Dataset/Rung_Sac_2/Rung_Sac_Demo_2",
+      "reference": "/workspace/Feature4/Dataset/Rung_Sac_2/Rung_Sac_demo_2.png",
+      "jitter_m": 10.0,
+      "jitter_crops": 8,
+      "seed": 0
+    },
+    "test": {
+      "name": "test_demo1",
+      "queries": "/workspace/Feature4/Dataset/Rung_Sac_1/Rung_Sac_Demo_1",
+      "reference": "/workspace/Feature4/Dataset/Rung_Sac_1/Rung_Sac_demo.png",
+      "stride_m": 10.0,
+      "min_valid_fraction": 0.4
+    },
+    "tile_side": "EXIF footprint width of the query set (median 2 * RelativeAltitude * tan(FOV / 2)), square, north-up",
+    "query_geometry": "rotated north-up by 360 - FlightYawDegree and resampled to 0.20 m/px at the EXIF footprint scale, as rung_sac.scale_search at multiple 1.00"
+  },
+  "train": null,
+  "test": {
+    "queries": 48,
+    "tiles": 11200,
+    "tile_side_px": 524,
+    "exif_width_m": 104.85011873013362,
+    "exif_px_per_native_px": 0.13106264841266702,
+    "stride_px": 50.0,
+    "reference_sha256": "214f2c04cdd1427552d2b88688379e6ba7942e3bd93f58b33c73e6b316b571f5",
+    "grid": {
+      "analysis_size_wh": [
+        1159,
+        3798
+      ],
+      "analysis_spacing_m": [
+        0.20002331988253338,
+        0.20001034300210146
+      ]
+    },
+    "multiples": [
+      1.0,
+      0.65,
+      0.675,
+      0.7,
+      0.725,
+      0.75,
+      0.775,
+      0.8,
+      0.825,
+      0.85,
+      0.875,
+      0.9,
+      0.925,
+      0.95,
+      0.975
+    ],
+    "tile_side_px_by_multiple": {
+      "1.000": 524,
+      "0.650": 341,
+      "0.675": 354,
+      "0.700": 367,
+      "0.725": 380,
+      "0.750": 393,
+      "0.775": 406,
+      "0.800": 419,
+      "0.825": 433,
+      "0.850": 446,
+      "0.875": 459,
+      "0.900": 472,
+      "0.925": 485,
+      "0.950": 498,
+      "0.975": 511
+    },
+    "tiles_by_multiple": {
+      "1.000": 760,
+      "0.650": 727,
+      "0.675": 735,
+      "0.700": 738,
+      "0.725": 740,
+      "0.750": 741,
+      "0.775": 742,
+      "0.800": 741,
+      "0.825": 744,
+      "0.850": 749,
+      "0.875": 755,
+      "0.900": 755,
+      "0.925": 758,
+      "0.950": 757,
+      "0.975": 758
+    }
+  },
+  "source_dataset": "/workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/dataset/demo2_to_demo1/run",
+  "source_summary_sha256": "661b3fda6b0d4cf2faec81707a1e0398bc4cfb37a8c5e802e9a0c31670c2841f",
+  "check": "multiple 1.00 tiles and all queries equal the source dataset (ids, centres, WGS 84, valid fraction, pixels)"
+}

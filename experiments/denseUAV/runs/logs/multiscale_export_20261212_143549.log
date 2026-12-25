@@ -1,0 +1,8 @@
+Started 2026-12-12T14:35:49+00:00
+Tiles per multiple: {'1.000': 194, '0.650': 203, '0.675': 203, '0.700': 203, '0.725': 202, '0.750': 202, '0.775': 203, '0.800': 201, '0.825': 201, '0.850': 202, '0.875': 198, '0.900': 198, '0.925': 197, '0.950': 197, '0.975': 194}
+Written: /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/dataset/multiscale/demo1_to_demo2/run
+rc 0
+Tiles per multiple: {'1.000': 760, '0.650': 727, '0.675': 735, '0.700': 738, '0.725': 740, '0.750': 741, '0.775': 742, '0.800': 741, '0.825': 744, '0.850': 749, '0.875': 755, '0.900': 755, '0.925': 758, '0.950': 757, '0.975': 758}
+Written: /workspace/Feature4/Feature_1_4_nonGPS_sampling_characteristics/experiments/denseUAV/runs/dataset/multiscale/demo2_to_demo1/run
+rc 0
+Finished 2026-12-12T14:50:01+00:00
