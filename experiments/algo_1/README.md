@@ -11,7 +11,6 @@ và output. Bố cục 8 phase cũ (`01_input` … `08_localization`, `phases.js
 | `configs/` | Config cho các script trên và default của `core.filter`, `core.run_descriptor` |
 | `tests/` | Test của các script trong `code/` |
 | `docs/` | Báo cáo từng thử nghiệm (candidate clustering, spatial NMS, integral descriptor, single crop, end-to-end) |
-| `tex-examples/` | Bảng và hình LaTeX dựng từ kết quả cũ |
 | `river_tree_research/` | Nghiên cứu sông/cây (boundary Γ) |
 | `testing/` | **Output để kiểm tra sau này**: `testing/<phase>/runs/` và `results/`, [run index](testing/RUN_INDEX.md), [approved flow](testing/docs/APPROVED_FLOW.md) |
 

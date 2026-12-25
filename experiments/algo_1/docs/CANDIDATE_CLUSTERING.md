@@ -13,7 +13,7 @@ Distances are checked against that run's unchanged `handoff.geojson`.
 
 ## Paper and selection rule
 
-The primary manuscript `Feature4_leaf_tree_non_GPS-2026100615h.pdf`, Definition 2.8
+The primary manuscript, Definition 2.8
 (physical page 6), requires three distinct nearest sites, a strictly farther fourth site,
 and a location outside the site union. Revalidation uses a triple residual ≤ 0.001 px
 and fourth-site margin > 0.001 px. All 173 input points passed again.

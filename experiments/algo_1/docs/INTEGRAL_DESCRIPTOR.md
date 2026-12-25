@@ -1,7 +1,7 @@
 # Phase 06 integral descriptor — 2026-10-16
 
 Implemented in experiments only, following the supplied descriptor specification
-and the primary-paper interpretation in `docs/PAPER_NOTES.md`. Existing
+and the primary-paper interpretation. Existing
 candidate-generation, geometry, production descriptor and matching code is unchanged.
 
 ## Inputs and location

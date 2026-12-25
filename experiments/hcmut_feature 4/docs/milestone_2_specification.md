@@ -34,7 +34,7 @@ Those entrypoints are audited, not invoked against this independent dataset.
 
 ## Mathematical specification and units
 
-See `docs/PAPER_NOTES.md` in the repository: primary manuscript Definitions
+Primary manuscript Definitions
 2.10–2.13 and Section 3 define raw geometry/appearance blocks and positive
 weighted Euclidean matching. Section 4.2 supplies the illustrative fields.
 

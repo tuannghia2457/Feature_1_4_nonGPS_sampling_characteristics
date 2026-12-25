@@ -86,7 +86,14 @@ bash experiments/rung_sac/workspace/setup.sh
 
 The script installs the compiler, CMake, CGAL and ExifTool with `apt`, creates `.venv`, installs `requirements.txt`, and builds and checks the package.
 
-**Windows:** follow [docs/WINDOWS_SETUP_NGHIA.md](docs/WINDOWS_SETUP_NGHIA.md) (Visual Studio Build Tools, CGAL from vcpkg).
+**Windows:** install the C++ tools of Visual Studio, and CGAL with vcpkg (`vcpkg install cgal:x64-windows-static-md`). Then run in an "x64 Native Tools Command Prompt":
+
+```bat
+py -3.12 -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+pip install -e . -Ccmake.define.CMAKE_TOOLCHAIN_FILE=<vcpkg>/scripts/buildsystems/vcpkg.cmake -Ccmake.define.VCPKG_TARGET_TRIPLET=x64-windows-static-md
+```
 
 Versions recorded on 2026-11-22 on the machine of the runs: Python 3.12.15, CGAL 5.6.1, pybind11 3.1.0, NumPy 2.5.3, SciPy 1.18.1, scikit-image 0.26.0, Shapely 2.1.2, Pillow 12.3.0, Matplotlib 3.11.2, ExifTool 13.64.
 

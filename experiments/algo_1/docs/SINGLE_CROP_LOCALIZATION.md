@@ -5,7 +5,7 @@
 
 ## Paper và phạm vi
 
-Bản thảo chính [Generalized Voronoi–Integral Descriptors](../../../../Feature4_leaf_tree_non_GPS-2026100615h.pdf),
+Bản thảo chính "Generalized Voronoi–Integral Descriptors",
 Algorithm 1, trang vật lý 8–11, dùng descriptor thô
 `S=[W_geom,W_app]` và khoảng cách
 `sqrt(lambda_g * ||delta W_geom||² + lambda_a * ||delta W_app||²)`.
@@ -21,7 +21,7 @@ Trang 15–18 yêu cầu dữ liệu bay/ground truth độc lập để đánh 
 
 ## Chạy lại
 
-Từ repository root, sau khi setup theo [Windows guide](../../../docs/WINDOWS_SETUP_NGHIA.md):
+Từ repository root, sau khi setup theo [hướng dẫn cài đặt](../../../README.md#installation):
 
 ```powershell
 .\.venv312\Scripts\python.exe -B -m experiments.algorithm_1.phase_08_localization.code.run_algorithm_1 --config experiments/algorithm_1/phase_08_localization/configs/single_crop_tau60_R60.json

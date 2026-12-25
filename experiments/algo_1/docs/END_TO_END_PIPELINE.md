@@ -12,7 +12,7 @@ Các paths đã đóng băng trong output cũ được giữ và có relocation 
 ## Setup và một lệnh chạy
 
 Dùng Python 3.12 và editable native package theo
-[Windows setup](../../../docs/WINDOWS_SETUP_NGHIA.md). Chạy từ repository root:
+[hướng dẫn cài đặt](../../../README.md#installation). Chạy từ repository root:
 
 ```powershell
 .\.venv312\Scripts\python.exe -B -m experiments.algorithm_1.run_end_to_end --reference examples/rung-ngap-man-can-gio-viviu-14.jpg --crop-size 233 299

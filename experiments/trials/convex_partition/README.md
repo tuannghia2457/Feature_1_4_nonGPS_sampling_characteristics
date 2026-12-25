@@ -1,8 +1,6 @@
 # Kết quả kiểm tra mới — 2026-10-09
 
-Lượt đã xác minh: **run_2026_10_09_01**. Hướng dẫn dùng để chạy:
-[check_convex](../../../docs/Task01_Convex_and_Algo1/convex/check_convex/CLI_DEMO.md)
-và [partition](../../../docs/Task01_Convex_and_Algo1/convex/partition/CLI_DEMO.md).
+Lượt đã xác minh: **run_2026_10_09_01**.
 
 Đã xóa **28 file log cũ** trong hai nhánh check_convex và partition.
 [Danh sách đã xóa](cleanup_old_logs_2026_10_09.json) ghi đường dẫn và SHA-256.
@@ -76,13 +74,12 @@ Script chạy lại từ chối output đã tồn tại và không tự xóa log
 
 # Convex processing output index
 
-Reorganized **2026-10-09**. These two stage directories mirror
-[the Task02 documentation](../../../docs/Task01_Convex_and_Algo1/README.md).
+Reorganized **2026-10-09** into two stage directories.
 
-| Stage | Output directory | Guides |
-|---|---|---|
-| Step A: validate/classify convex or nonconvex | [check_convex](check_convex/) | [CLI](../../../docs/Task01_Convex_and_Algo1/convex/check_convex/CLI_DEMO.md), [data](../../../docs/Task01_Convex_and_Algo1/convex/check_convex/DATA_PIPELINE.md), [report](../../../docs/Task01_Convex_and_Algo1/convex/check_convex/TECHNICAL_REPORT.md) |
-| Step B: convex partition, piece validation and benchmarking | [partition](partition/) | [CLI](../../../docs/Task01_Convex_and_Algo1/convex/partition/CLI_DEMO.md), [data](../../../docs/Task01_Convex_and_Algo1/convex/partition/DATA_PIPELINE.md), [report](../../../docs/Task01_Convex_and_Algo1/convex/partition/TECHNICAL_REPORT.md) |
+| Stage | Output directory |
+|---|---|
+| Step A: validate/classify convex or nonconvex | [check_convex](check_convex/) |
+| Step B: convex partition, piece validation and benchmarking | [partition](partition/) |
 
 Within check_convex:
 

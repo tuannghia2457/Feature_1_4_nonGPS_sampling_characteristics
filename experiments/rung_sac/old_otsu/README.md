@@ -10,4 +10,4 @@ Chuyển vào đây ngày 2026-11-16. Mọi báo cáo và hình trong thư mục
 | [LAMBDA_SWEEP.md](LAMBDA_SWEEP.md) | Quét λa / λg; quyết định giữ λg = 1, λa = 0,5 vẫn là quy tắc mặc định |
 | [CROP_RETRIEVAL.md](CROP_RETRIEVAL.md), [figures/crop_retrieval_curves.png](figures/crop_retrieval_curves.png) | Truy xuất 217 ảnh nhỏ đặt tâm tại đỉnh của database cũ |
 
-Các lượt chạy tương ứng nằm trong `experiments/rung_sac/runs/old_otsu/` (Git bỏ qua) và trong `experiments/algo_1/testing/` (giữ nguyên chỗ theo AGENTS.md). Mã và cấu hình trong `experiments/rung_sac/` vẫn dùng được: database là tham số dòng lệnh.
+Các lượt chạy tương ứng nằm trong `experiments/rung_sac/runs/old_otsu/` (Git bỏ qua) và trong `experiments/algo_1/testing/` (giữ nguyên chỗ). Mã và cấu hình trong `experiments/rung_sac/` vẫn dùng được: database là tham số dòng lệnh.
